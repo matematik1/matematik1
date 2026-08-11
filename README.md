@@ -30,9 +30,16 @@
     -webkit-text-fill-color: transparent;
     font-size: 2.5em;
   ">
-    Hi, I'm Yurii Dyshkant
+    Hi, I'm Mka (Yurii Dyshkant)
   </h1>
 </div>
+
+<!-- Typing SVG -->
+<p align="center" style="margin-top: -10px;">
+  <a href="https://readme-typing-svg.demolab.com">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2500&pause=1000&color=9ECE6A&center=true&vCenter=true&width=500&lines=KPI+Software+Engineering+Student;C%23+%26+Python+Developer;Industrial+Networking+%26+Cisco;Algorithms+%26+Math+Enthusiast" alt="Typing SVG" />
+  </a>
+</p>
 
 <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #7aa2f7, transparent);" />
 
@@ -111,13 +118,13 @@
 
 <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #7aa2f7, transparent);" />
 
-<!-- GitHub Stats -->
+<!-- GitHub Stats & Activity -->
 <div align="center" style="margin: 30px 0;">
-  <!-- Most Used Languages -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=matematik1&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&text_color=a9b1d6" alt="Top Languages" style="margin-bottom: 20px;" />
+  <!-- Картка 1: Деталі профілю -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=matematik1&theme=tokyonight" alt="GitHub Summary" style="max-width: 100%; margin-bottom: 15px;" />
   <br/>
-  <!-- GitHub Trophies -->
-  <img src="https://github-profile-trophy.vercel.app/?username=matematik1&theme=algolia&no-frame=true&column=4&margin-w=15&margin-h=15&no-bg=true&rank=-C,-UNKNOWN,-SECRET&title=Stars,Followers,Commits,Repositories" alt="GitHub Trophies" />
+  <!-- Картка 2: Загальна статистика з мовами -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=matematik1&theme=tokyonight" alt="Repos per Language" style="max-width: 100%;" />
 </div>
 
 <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #7aa2f7, transparent);" />
@@ -210,18 +217,11 @@
 <hr style="border: none; border-bottom: 1px solid #444; margin: 30px 0;" />
 
 <!-- Contact Links -->
-<div style="text-align: center; margin-top: 40px;">
-  <a
-    href="https://github.com/matematik1"
-    target="_blank"
-    style="text-decoration: none; margin-right: 10px; display: inline-block;"
-  >
-    <img
-      src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"
-      alt="GitHub"
-      height="35"
-    />
-  </a>
-</div>
+<p align="center" style="margin-top: 40px;">
+  <a href="https://github.com/matematik1" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="35" /></a>
+  <a href="https://t.me/yuriidyshkant" target="_blank"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" height="35" /></a>
+  <a href="https://discord.com/users/matematik1" target="_blank"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord User" height="35" /></a>
+  <a href="https://discord.gg/ks5jRSg3we" target="_blank"><img src="https://img.shields.io/badge/Join%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Server" height="35" /></a>
+</p>
 
 </div>
