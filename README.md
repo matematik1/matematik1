@@ -158,22 +158,6 @@
       <li>✔️ Traffic Generator & Collision Analysis</li>
       <li>✔️ MAC Address Table & OSI Layer 2/3</li>
     </ul>
-    <a
-      href="https://github.com/matematik1"
-      target="_blank"
-      style="
-        display: inline-block;
-        margin-top: 10px;
-        padding: 8px 16px;
-        background-color: #333;
-        color: #fff;
-        border-radius: 5px;
-        text-decoration: none;
-        font-size: 14px;
-      "
-    >
-      🔗 View Repositories
-    </a>
   </div>
 
   <!-- Project 2: Software Engineering & Algorithms -->
@@ -195,22 +179,6 @@
       <li>✔️ Custom UI Component Design</li>
       <li>✔️ Performance & Memory Optimization</li>
     </ul>
-    <a
-      href="https://github.com/matematik1"
-      target="_blank"
-      style="
-        display: inline-block;
-        margin-top: 10px;
-        padding: 8px 16px;
-        background-color: #333;
-        color: #fff;
-        border-radius: 5px;
-        text-decoration: none;
-        font-size: 14px;
-      "
-    >
-      🔗 View Code
-    </a>
   </div>
 </div>
 
