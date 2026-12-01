@@ -98,21 +98,21 @@
 ">
 
 ### 🎯 Quick Facts
-- 🎓 **Software Engineering** Student @ Igor Sikorsky Kyiv Polytechnic Institute (KPI)[cite: 3, 4]
+- 🎓 **Software Engineering** Student @ Igor Sikorsky Kyiv Polytechnic Institute (KPI)
 - 💻 Focused on **Systems, Application Programming & Software Architecture**
-- 🧮 Mathematical Olympiad participant with strong analytical problem-solving skills[cite: 6]
-- 🌐 Deepening knowledge in **Industrial Networking** (Cisco Packet Tracer, Industrial IoT, SCADA)[cite: 3, 4]
+- 🧮 Mathematical Olympiad participant with strong analytical problem-solving skills
+- 🌐 Deepening knowledge in **Industrial Networking** (Cisco Packet Tracer, Industrial IoT, SCADA)
 
 ### 🛠 What I Do
-- 🐍 Build applications using **Python, C#, and C**[cite: 6]
-- 🌐 Design, simulate, and configure complex network topologies and protocols[cite: 3, 4]
-- 🎨 Craft modern **UI/UX interfaces** and component systems in **Figma**[cite: 6]
-- 🤖 Integrate AI tools into workflows for rapid prototyping and manual code optimization[cite: 6]
+- 🐍 Build applications using **Python, C#, and C**
+- 🌐 Design, simulate, and configure complex network topologies and protocols
+- 🎨 Craft modern **UI/UX interfaces** and component systems in **Figma**
+- 🤖 Integrate AI tools into workflows for rapid prototyping and manual code optimization
 
 ### 💭 Philosophy & Focus
-- 🎯 Combining mathematical precision with technical execution[cite: 6]
-- 🔒 Interest in **Cybersecurity**, System Reliability, and AI advancements[cite: 6]
-- 📚 Continuous learner focused on writing clean, scalable, and optimized code[cite: 6]
+- 🎯 Combining mathematical precision with technical execution
+- 🔒 Interest in **Cybersecurity**, System Reliability, and AI advancements
+- 📚 Continuous learner focused on writing clean, scalable, and optimized code
 
 </div>
 
